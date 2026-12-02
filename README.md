@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+>  This Plugin is merged to Monorepo Here -> https://github.com/vanpariyar/wordpress-plugins
+
+
 ![Deploy](https://github.com/vanpariyar/wp-post-views/actions/workflows/main.yml/badge.svg)
 ![Test and Lint](https://github.com/vanpariyar/wp-post-views/actions/workflows/test.yml/badge.svg)
 
